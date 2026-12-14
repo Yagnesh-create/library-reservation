@@ -124,3 +124,29 @@ The prioritised requirements list and timebox plan are updated throughout.
 Repository: https://github.com/Yagnesh-create/library-reservation  
 Tag: exp1-final  
 Team board: https://github.com/users/Yagnesh-create/projects/3
+
+## Screenshots
+
+![Decision matrix](screenshots/01-decision-matrix.png)
+
+Figure 1: Weighted decision matrix in Excel
+
+![Sample data and git log](screenshots/02-data-and-git-log.png)
+
+Figure 2: Building the sample data and the commit history
+
+![GitHub repository](screenshots/03-github-repository.png)
+
+Figure 3: Project repository on GitHub
+
+![Report on GitHub](screenshots/04-report-on-github.png)
+
+Figure 4: Process model report in the repository
+
+![Team board](screenshots/05-team-board.png)
+
+Figure 5: Team board on GitHub Projects
+
+![Product backlog](screenshots/06-product-backlog.png)
+
+Figure 6: First product backlog
