@@ -12,7 +12,7 @@ To break the Library Seat and Book Reservation project into a work breakdown str
 
 ## Tools used
 
-Microsoft Excel (PERT, COCOMO, critical path, Gantt chart and resource histogram), draw.io web edition (WBS trees and network diagram), Git and GitHub.
+Microsoft Excel 16.0, build 20625 (PERT, COCOMO, critical path, Gantt chart and resource histogram), draw.io web edition 32.8.8 (WBS trees and network diagram), Git 2.55.0 and GitHub (web).
 
 ## Brief theory
 

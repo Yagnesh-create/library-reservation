@@ -10,7 +10,7 @@
 
 To study the characteristics of the Library Seat and Book Reservation project and choose a suitable software process model, with reasons.
 
-**Tools:** Microsoft Excel (scoring matrix), Microsoft Word (report), Git and GitHub.
+**Tools:** Microsoft Excel 16.0 (build 20625, scoring matrix), Microsoft Word 16.0 (build 20625, report), Git 2.55.0 and GitHub (web).
 
 **Expected outcomes:** compare classical, evolutionary and agile models; find the project factors that affect the choice; justify the choice with a weighted decision matrix.
 
