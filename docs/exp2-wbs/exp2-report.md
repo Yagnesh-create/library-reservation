@@ -105,7 +105,7 @@ Durations are in working days. Te = (O + 4M + P) / 6 and standard deviation = (P
 | 8.1 | Timebox planning and tracking | 1 | 2 | 3 | 2.00 |
 | 8.2 | Reviews and reports | 1 | 2 | 3 | 2.00 |
 
-The work packages add up to 54.18 working days. Taken as independent, their combined standard deviation is 2.52 days.
+The work packages add up to 54.17 working days. Taken as independent, their combined standard deviation is 2.52 days.
 
 COCOMO gives a much larger figure (5.40 months for 1.41 people) than the sum of PERT tasks (about 2.7 months for one person). COCOMO is based on industry projects and includes a full life cycle with documentation and support. The PERT plan covers only the reduced student version. The gap is a warning that the PERT values may be optimistic.
 
@@ -117,18 +117,18 @@ Using only the logical dependencies, the project is 31.33 days long and the crit
 
 **6.1 > 6.2 > 1.1 > 1.2 > 2.1 > 2.2 > 4.2 > 7.1 > 7.2 > 8.2**
 
-A slip in any of these tasks moves the end date. Other tasks have some slack; for example 5.1 has 1.00 day and 1.3 has 7.99 days.
+A slip in any of these tasks moves the end date. Other tasks have some slack; for example 5.1 has 1.00 day and 1.3 has 8.00 days.
 
 ## 6. Resources and levelling
 
-The only resource is Yagnesh Kalluru. Before levelling, up to 4 tasks fall on the same days, which one person cannot do. The tasks were therefore placed one after another in timebox order. After levelling the peak is 1 task, the project takes 54.18 working days and it finishes on 5 Mar 2027. In the levelled plan every task in the chain affects the end date, so there is no spare time to absorb delays.
+The only resource is Yagnesh Kalluru. Before levelling, up to 4 tasks fall on the same days, which one person cannot do. The tasks were therefore placed one after another in timebox order. After levelling the peak is 1 task, the project takes 54.17 working days and it finishes on 5 Mar 2027. In the levelled plan every task in the chain affects the end date, so there is no spare time to absorb delays.
 
 ## 7. Milestones
 
 | Milestone | Work packages completed | Date |
 | --- | --- | --- |
 | Foundations review | 6.1, 6.2, 8.1 | 31 Dec 2026 |
-| Timebox 1 review | 5.1, 1.1, 1.2 | 14 Jan 2027 |
+| Timebox 1 review | 5.1, 1.1, 1.2 | 13 Jan 2027 |
 | Timebox 2 review | 2.1, 2.2, 3.1 | 27 Jan 2027 |
 | Timebox 3 review | 3.2, 3.3, 1.3 | 9 Feb 2027 |
 | Timebox 4 review | 4.1, 4.2, 5.2 | 19 Feb 2027 |
@@ -140,7 +140,7 @@ The work packages follow backlog stories US01 to US12, and the actors and scope 
 
 ## Result
 
-The project was broken into 19 work packages under four WBS views. Basic COCOMO gave 7.61 person-months, 5.40 months and about Rs 3.80 lakh. PERT gave 54.18 working days. The logical critical path is 31.33 days, and the levelled one-person plan runs from 21 December 2026 to 5 March 2027.
+The project was broken into 19 work packages under four WBS views. Basic COCOMO gave 7.61 person-months, 5.40 months and about Rs 3.80 lakh. PERT gave 54.17 working days. The logical critical path is 31.33 days, and the levelled one-person plan runs from 21 December 2026 to 5 March 2027.
 
 ## Repository
 
