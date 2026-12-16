@@ -15,10 +15,12 @@ Students reserve a study seat or a book online. A held seat is released if the s
 | `docs/exp1-decision-matrix.xlsx` | Weighted scoring sheet |
 | `docs/exp1-product-backlog.md` | First product backlog |
 | `docs/Exp1_24BCE0886.docx` | Experiment 1 report in Word |
+| `docs/exp2-wbs/` | Experiment 2: WBS views, dictionary, estimates, schedule and report |
+| `docs/BCSE301P_24BCE0886.docx` | Experiments 1 and 2 in one Word document |
 | `docs/screenshots/` | Screenshots used in the report |
 | `data/` | Sample data for seats, books, members and reservations |
 | `scripts/make-data.ps1` | Script that builds the sample data |
-| `docs/exp2-wbs` to `docs/exp10-ui` | Later experiments |
+| `docs/exp3-*` to `docs/exp10-ui` | Later experiments |
 
 ## How to run
 
