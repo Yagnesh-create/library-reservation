@@ -121,7 +121,7 @@ A slip in any of these tasks moves the end date. Other tasks have some slack; fo
 
 ## 6. Resources and levelling
 
-The only resource is Yagnesh Kalluru. Before levelling, up to 4 tasks fall on the same days, which one person cannot do. The tasks were therefore placed one after another in timebox order. After levelling the peak is 1 task, the project takes 54.17 working days and it finishes on 5 Mar 2027. In the levelled plan every task in the chain affects the end date, so there is no spare time to absorb delays.
+The only resource is Yagnesh Kalluru. Before levelling, up to 4 tasks fall on the same days, which one person cannot do. The tasks were therefore placed one after another in timebox order. After levelling the peak is 1 task, the project takes 54.17 working days and it finishes on 5 Mar 2027. In the levelled plan every task in the chain affects the end date, so there is no spare time to absorb delays. The levelled plan was saved as the baseline on 16 December 2026 in exp2-baseline.csv.
 
 ## 7. Milestones
 
